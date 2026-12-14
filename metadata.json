@@ -1,0 +1,6 @@
+{
+  "name": "GIRLY - Women-Only Ride Hailing India",
+  "description": "India's safety-first women-only ride-hailing platform connecting verified female passengers with verified female drivers, featuring Safer Pickup recommendations, real-time trip monitoring, and SOS protection.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
